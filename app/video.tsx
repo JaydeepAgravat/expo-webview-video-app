@@ -4,6 +4,8 @@ import { useRef } from "react";
 import { StyleSheet, View } from "react-native";
 import AppButton from "../components/AppButton";
 
+const TEST_VIDEO_URI = "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8";
+
 export default function VideoScreen() {
   const videoRef = useRef<Video>(null);
 
@@ -12,7 +14,7 @@ export default function VideoScreen() {
       <Video
         ref={videoRef}
         source={{
-          uri: "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          uri: TEST_VIDEO_URI,
         }}
         style={styles.video}
         useNativeControls
